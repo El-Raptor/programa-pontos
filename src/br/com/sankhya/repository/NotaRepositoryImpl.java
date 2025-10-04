@@ -1,9 +1,9 @@
-package br.com.sankhya.main.repository;
+package br.com.sankhya.repository;
 
 import br.com.sankhya.extensions.actionbutton.ContextoAcao;
 import br.com.sankhya.extensions.actionbutton.Registro;
-import br.com.sankhya.main.exception.NotaNotFoundException;
-import br.com.sankhya.main.model.Nota;
+import br.com.sankhya.exception.NotaNotFoundException;
+import br.com.sankhya.model.Nota;
 
 import java.math.BigDecimal;
 import java.util.Arrays;

@@ -1,9 +1,9 @@
-package br.com.sankhya.main.factory;
+package br.com.sankhya.factory;
 
 import br.com.sankhya.extensions.actionbutton.ContextoAcao;
-import br.com.sankhya.main.repository.NotaRepository;
-import br.com.sankhya.main.repository.NotaRepositoryImpl;
-import br.com.sankhya.main.service.NotaService;
+import br.com.sankhya.repository.NotaRepository;
+import br.com.sankhya.repository.NotaRepositoryImpl;
+import br.com.sankhya.service.NotaService;
 
 public class NotaServiceFactory {
     public static NotaService create(ContextoAcao ctx) throws Exception{

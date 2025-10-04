@@ -1,7 +1,7 @@
-package br.com.sankhya.main.service;
+package br.com.sankhya.service;
 
-import br.com.sankhya.main.model.Nota;
-import br.com.sankhya.main.repository.NotaRepository;
+import br.com.sankhya.model.Nota;
+import br.com.sankhya.repository.NotaRepository;
 
 import java.math.BigDecimal;
 import java.math.RoundingMode;

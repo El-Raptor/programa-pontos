@@ -1,4 +1,4 @@
-package br.com.sankhya.main.exception;
+package br.com.sankhya.exception;
 
 public class InvalidDiscountException extends RuntimeException {
     public InvalidDiscountException(String message) {

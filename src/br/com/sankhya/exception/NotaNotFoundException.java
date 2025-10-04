@@ -1,4 +1,4 @@
-package br.com.sankhya.main.exception;
+package br.com.sankhya.exception;
 
 public class NotaNotFoundException extends RuntimeException {
     public NotaNotFoundException(String message) {

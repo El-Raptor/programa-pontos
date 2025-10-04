@@ -1,4 +1,4 @@
-package test.sankhya.com.br.service;
+package test.java.br.com.sankhya.service;
 
 import br.com.sankhya.model.Nota;
 import br.com.sankhya.repository.NotaRepository;

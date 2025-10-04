@@ -1,4 +1,4 @@
-package br.com.sankhya.main.model;
+package br.com.sankhya.model;
 
 import java.math.BigDecimal;
 

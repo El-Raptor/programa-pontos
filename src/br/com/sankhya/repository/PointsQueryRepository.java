@@ -1,9 +1,9 @@
-package br.com.sankhya.main.repository;
+package br.com.sankhya.repository;
 
 import br.com.sankhya.extensions.actionbutton.ContextoAcao;
 import br.com.sankhya.extensions.actionbutton.QueryExecutor;
 import br.com.sankhya.extensions.actionbutton.Registro;
-import br.com.sankhya.main.exception.QueryException;
+import br.com.sankhya.exception.QueryException;
 
 import java.math.BigDecimal;
 

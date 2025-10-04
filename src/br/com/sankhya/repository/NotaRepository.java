@@ -1,7 +1,7 @@
-package br.com.sankhya.main.repository;
+package br.com.sankhya.repository;
 
 import br.com.sankhya.extensions.actionbutton.Registro;
-import br.com.sankhya.main.model.Nota;
+import br.com.sankhya.model.Nota;
 
 import java.math.BigDecimal;
 

@@ -1,12 +1,12 @@
-package main.sankhya.com.br;
+package br.com.sankhya;
 
 import br.com.sankhya.extensions.actionbutton.AcaoRotinaJava;
 import br.com.sankhya.extensions.actionbutton.ContextoAcao;
 import br.com.sankhya.jape.core.JapeSession;
 import br.com.sankhya.jape.core.JapeSession.SessionHandle;
 import br.com.sankhya.modelcore.MGEModelException;
-import br.com.sankhya.main.factory.NotaServiceFactory;
-import br.com.sankhya.main.service.NotaService;
+import br.com.sankhya.factory.NotaServiceFactory;
+import br.com.sankhya.service.NotaService;
 
 
 /**
