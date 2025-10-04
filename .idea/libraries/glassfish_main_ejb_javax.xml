@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="glassfish.main.ejb.javax" type="repository">
+    <properties maven-id="org.glassfish.main.ejb:javax.ejb:3.1.2.2" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../../Java/javax.ejb-3.1.2.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../../Java/javax.transaction-3.1.2.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../../Java/javax.annotation-3.1.2.2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
