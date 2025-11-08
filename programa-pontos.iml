@@ -7,29 +7,49 @@
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
-    <orderEntry type="library" name="jape-4.14b250" level="project" />
-    <orderEntry type="library" name="mge-modelcore-4.14b250" level="project" />
+    <orderEntry type="library" name="glassfish.main.ejb.javax" level="project" />
+    <orderEntry type="library" name="net.bytebuddy.byte.buddy" level="project" />
+    <orderEntry type="library" name="objenesis" level="project" />
+    <orderEntry type="library" name="mge-modelcore-4.35b128" level="project" />
+    <orderEntry type="library" name="jape-4.35b128" level="project" />
+    <orderEntry type="library" name="sanws-4.35b128" level="project" />
+    <orderEntry type="library" name="junit-jupiter-5.8.1" level="project" />
     <orderEntry type="module-library">
-      <library name="JUnit5.8.1">
+      <library>
         <CLASSES>
-          <root url="jar://$MODULE_DIR$/../../../../Java/junit-jupiter-5.8.1.jar!/" />
-          <root url="jar://$MODULE_DIR$/../../../../Java/junit-jupiter-api-5.8.1.jar!/" />
-          <root url="jar://$MODULE_DIR$/../../../../Java/opentest4j-1.2.0.jar!/" />
-          <root url="jar://$MODULE_DIR$/../../../../Java/junit-platform-commons-1.8.1.jar!/" />
-          <root url="jar://$MODULE_DIR$/../../../../Java/apiguardian-api-1.1.2.jar!/" />
-          <root url="jar://$MODULE_DIR$/../../../../Java/junit-jupiter-params-5.8.1.jar!/" />
-          <root url="jar://$MODULE_DIR$/../../../../Java/junit-jupiter-engine-5.8.1.jar!/" />
-          <root url="jar://$MODULE_DIR$/../../../../Java/junit-platform-engine-1.8.1.jar!/" />
+          <root url="jar://$MODULE_DIR$/../../../../Java/JARs/junit-jupiter-api-5.8.1.jar!/" />
         </CLASSES>
         <JAVADOC />
         <SOURCES />
       </library>
     </orderEntry>
-    <orderEntry type="library" name="mockito-core-4.11.0" level="project" />
-    <orderEntry type="library" name="mockito-junit-jupiter-4.11.0" level="project" />
-    <orderEntry type="library" name="sanws-4.14b250" level="project" />
-    <orderEntry type="library" name="glassfish.main.ejb.javax" level="project" />
-    <orderEntry type="library" name="net.bytebuddy.byte.buddy" level="project" />
-    <orderEntry type="library" name="objenesis" level="project" />
+    <orderEntry type="module-library">
+      <library>
+        <CLASSES>
+          <root url="jar://$MODULE_DIR$/../../../../Java/JARs/junit-jupiter-engine-5.8.1.jar!/" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES />
+      </library>
+    </orderEntry>
+    <orderEntry type="module-library">
+      <library>
+        <CLASSES>
+          <root url="jar://$MODULE_DIR$/../../../../Java/JARs/junit-jupiter-params-5.8.1.jar!/" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES />
+      </library>
+    </orderEntry>
+    <orderEntry type="module-library">
+      <library>
+        <CLASSES>
+          <root url="jar://$MODULE_DIR$/../../../../Java/JARs/mockito-junit-jupiter-4.11.0.jar!/" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES />
+      </library>
+    </orderEntry>
+    <orderEntry type="library" name="apiguardian-api-1.1.2" level="project" />
   </component>
 </module>

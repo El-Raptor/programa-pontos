@@ -7,6 +7,9 @@ import br.com.sankhya.exception.QueryException;
 
 import java.math.BigDecimal;
 
+/**
+ * Realiza as consultas personalizadas ao banco de dados.
+ */
 public class PointsQueryRepository {
     private final ContextoAcao ctx;
     private final Registro notaReg;
@@ -16,7 +19,13 @@ public class PointsQueryRepository {
         this.notaReg = notaReg;
     }
 
-    public BigDecimal getPoints() {
+    /**
+     * Obtém os pontos e os converte para reais.
+     *
+     * @return <code>BigDecimal</code>: Converted points.
+     */
+    public BigDecimal getConvertedPoints() {
+        // Taxa de conversão definido nos parâmetros do sistema.
         BigDecimal convertionRate = (BigDecimal) ctx.getParametroSistema("PTSTAXACONV");
         BigDecimal codparc = (BigDecimal) notaReg.getCampo("CODPARC");
 
@@ -41,6 +50,10 @@ public class PointsQueryRepository {
         }
     }
 
+    /**
+     * Obtém o valor do crédito aberto do cliente.
+     * @return
+     */
     public BigDecimal getCredito() {
         BigDecimal codparc = (BigDecimal) notaReg.getCampo("CODPARC");
         QueryExecutor queryExecutor = ctx.getQuery();

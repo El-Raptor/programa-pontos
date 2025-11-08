@@ -1,8 +1,7 @@
-package test.java.br.com.sankhya.service;
+package br.com.sankhya.service;
 
 import br.com.sankhya.model.Nota;
 import br.com.sankhya.repository.NotaRepository;
-import br.com.sankhya.service.NotaService;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;

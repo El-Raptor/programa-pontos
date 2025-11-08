@@ -10,7 +10,9 @@ import br.com.sankhya.service.NotaService;
 
 
 /**
- * Este programa realiza o resgate do item selecionado para o cliente da nota
+ * Este programa é um serviço para o módulo personalizado Programa de Pontos.
+ * Ele tem como função realizar o resgate do prêmio para uma nota selecionada e
+ * aplicar um desconto de acordo com a quantidade de pontos do cliente da nota.
  *
  * @author Felipe S. Lopes (felipe.lopes@sankhya.com.br)
  * @version 2.0.0

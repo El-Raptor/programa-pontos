@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="junit-jupiter-5.8.1">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../../Java/JARs/junit-jupiter-5.8.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../../Java/JARs/mockito-core-4.11.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

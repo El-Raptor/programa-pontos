@@ -12,8 +12,7 @@ public interface NotaRepository {
     BigDecimal getPoints();
     BigDecimal getCredito();
     BigDecimal getManualDiscount();
-    Registro getRegistro();
 
-    void updatePoints(Nota nota);
+    void updateClaimedPoints(BigDecimal points);
     void updateProperties(Nota nota);
 }

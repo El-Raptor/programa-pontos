@@ -2,6 +2,10 @@ package br.com.sankhya.model;
 
 import java.math.BigDecimal;
 
+/**
+ * Modelo da entidade Nota, modelado ao redor da tabela TGFCAB (Cabeçalho de Notas) do sistema EIP SankhyaOm.
+ *
+ */
 public class Nota {
     private BigDecimal nunota;
     private BigDecimal vlrdesctot;
@@ -9,7 +13,7 @@ public class Nota {
     private BigDecimal adVlrdesc;
     private BigDecimal vlrtot;
     private BigDecimal codtipoper;
-    private BigDecimal points;
+    private BigDecimal points; // Pontos já convertidos para moeda
     private BigDecimal descontoPts;
     private int itemsQty;
 

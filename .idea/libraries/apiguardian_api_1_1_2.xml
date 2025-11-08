@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="apiguardian-api-1.1.2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../../Java/JARs/apiguardian-api-1.1.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../../Java/JARs/junit-jupiter-engine-5.8.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../../Java/JARs/junit-platform-commons-1.8.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../../Java/JARs/junit-platform-engine-1.8.1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

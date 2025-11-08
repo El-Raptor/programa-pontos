@@ -57,7 +57,7 @@ public class NotaRepositoryImpl implements NotaRepository {
      */
     @Override
     public BigDecimal getPoints() {
-        return pointsRepository.getPoints();
+        return pointsRepository.getConvertedPoints();
     }
 
     /**
@@ -75,17 +75,12 @@ public class NotaRepositoryImpl implements NotaRepository {
                 : BigDecimal.ZERO);
     }
 
-    @Override
-    public Registro getRegistro() {
-        return notaReg;
-    }
-
     /**
-     * @param nota
+     * @param points
      */
     @Override
-    public void updatePoints(Nota nota) {
-        persistenceRepository.updatePoints(nota.getPoints());
+    public void updateClaimedPoints(BigDecimal points) {
+        persistenceRepository.updateClaimedPoints(points);
     }
 
     /**
